@@ -1,0 +1,5 @@
+Snowy,1,Cat,White
+Rocky,3,Dog,BullDog
+Simba,5,Dog,Golden Retriever
+Kitty,2,Cat,Calico
+Nala,2,Cat,Light Brown
